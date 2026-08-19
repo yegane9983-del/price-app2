@@ -1,0 +1,6 @@
+{
+  "appId": "com.qeymatgar.app",
+  "appName": "قیمت‌گر",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
